@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471589893643",
+    "project_id": "bells-uni-info-app",
+    "storage_bucket": "bells-uni-info-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471589893643:android:d49a3b6e0d83dbbc71b90e",
+        "android_client_info": {
+          "package_name": "com.bells.mobileinformationapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrheyVFsNYX6UXH4KtgVujG0Ub_w8B0sg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

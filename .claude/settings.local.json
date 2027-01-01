@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dart analyze *)",
+      "Bash(flutter clean *)",
+      "Bash(flutter pub *)"
+    ]
+  }
+}

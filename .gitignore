@@ -1,0 +1,8 @@
+node_modules/
+functions/node_modules/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.env
+.env.*

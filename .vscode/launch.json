@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "bells_uni_info",
+            "cwd": "bells_uni_info",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "bells_uni_info (profile mode)",
+            "cwd": "bells_uni_info",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "bells_uni_info (release mode)",
+            "cwd": "bells_uni_info",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
